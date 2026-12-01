@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>LISA - Laboratories of Image, Signal processing and Acoustic Image Research Unit</p>
+    <p>LISA - Laboratory of Image Synthesis and Analysis</p>
     <p>Av. F.D. Roosevelt 50, CP 165/56 - 1050 Bruxelles - Belgium</p>
 
 news: true # includes a list of news items
@@ -25,3 +25,10 @@ A recurring theme in my research is **depth image-based rendering (DIBR)** — t
 Two extensions matter most to me. The first is **non-Lambertian content**: glossy, transparent, and reflective objects break the assumptions of classical DIBR because their features do not move linearly with the camera. My work on non-Lambertian maps models that non-linearity directly in the light field, letting such scenes be rendered and synthesized without an explicit 3D reconstruction. The second is **plenoptic cameras**: their dense local angular sampling changes what is possible. I have developed calibration and structure-from-motion methods that work on the raw micro-images of these cameras, and a view synthesizer that navigates free viewpoints from a single plenoptic capture.
 
 The [About]({{ site.baseurl | prepend: site.url }}/about/) page has more on my background, and [Google Scholar](https://scholar.google.be/citations?user=FqPM5OQAAAAJ) carries the full publication list.
+
+<!-- The theme writes the "selected publications" heading in lower case; capitalize its first letter. -->
+<style>
+  h2:has(> a[href$="/publications/"])::first-letter {
+    text-transform: uppercase;
+  }
+</style>

@@ -10,7 +10,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>LISA - Laboratories of Image, Signal processing and Acoustic Image Research Unit</p>
+    <p>LISA - Laboratory of Image Synthesis and Analysis</p>
     <p>Av. F.D. Roosevelt 50, CP 165/56 - 1050 Bruxelles - Belgium</p>
 ---
 

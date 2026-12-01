@@ -144,6 +144,10 @@ def fetch_all(uid: str):
         start += PAGE_SIZE
         time.sleep(REQUEST_DELAY_S)
     print(f"fetched {len(papers)} papers from Google Scholar")
+    if not papers:
+        # An empty listing means Google served something other than the
+        # profile (consent wall, soft block); writing it would zero every badge.
+        sys.exit("error: Google Scholar returned no papers; leaving files untouched.")
     return papers
 
 
