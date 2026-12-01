@@ -12,7 +12,7 @@ scholar_userid: FqPM5OQAAAAJ # Google Scholar profile ID
 contact_note: >
   Please contact me through my email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal website of Sarah Dury, postdoctoral researcher at Université libre de Bruxelles.
+  Personal website of Sarah Dury, researcher at LISA-VR, Université libre de Bruxelles.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
