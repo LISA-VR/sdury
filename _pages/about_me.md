@@ -16,7 +16,7 @@ profile:
 
 # About
 
-I am an FNRS Chargée de Recherche at the LISA laboratory of the Université libre de Bruxelles. My work sits at the intersection of view synthesis, plenoptic imaging, and virtual reality: I build methods that recover and render real-world scenes directly from images, and I care about making those methods fast, robust, and useful outside the lab.
+I am a researcher at LISA-VR, Université libre de Bruxelles. My work sits at the intersection of view synthesis, plenoptic imaging, and virtual reality: I build methods that recover and render real-world scenes directly from images, and I care about making those methods fast, robust, and useful outside the lab.
 
 ## Background
 

@@ -18,7 +18,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am an FNRS Chargée de Recherche at the LISA laboratory of the Université libre de Bruxelles, where I work on view synthesis, plenoptic imaging, and virtual reality. I build methods that recover and render real-world scenes directly from images, and I care about making those methods fast, robust, and useful outside the lab.
+I am a researcher at LISA-VR, Université libre de Bruxelles, where I work on view synthesis, plenoptic imaging, and virtual reality. I build methods that recover and render real-world scenes directly from images, and I care about making those methods fast, robust, and useful outside the lab.
 
 A recurring theme in my research is **depth image-based rendering (DIBR)** — the idea that a handful of views plus their depth maps is often enough to synthesize new ones, without the dense multi-view rigs that other approaches require. I developed the **Reference View Synthesizer (RVS)**, a real-time DIBR tool released as open source, which is now the official view-synthesis reference tool in the MPEG-I standardization of immersive video. I have also built the companion **RLC** and **RPVC** tools for plenoptic 2.0 cameras and contributed to MPEG-I standardization since 2017.
 
