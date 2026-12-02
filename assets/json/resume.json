@@ -190,6 +190,14 @@
       "url": "https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Fachada%2C%20Sarah%22&l=list&p=1&s=10&sort=bestmatch"
     }
   ],
+  "talks": [
+    {
+      "title": "Plenoptic Camera for Virtual Reality - Insight to its Applications",
+      "date": "2024-08-22",
+      "awarder": "Intelligent Vehicles and Transportation Workshop 2024",
+      "summary": "Université libre de Bruxelles, Belgium"
+    }
+  ],
   "certificates": [],
   "interests": [
     {

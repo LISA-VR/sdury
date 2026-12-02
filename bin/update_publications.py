@@ -45,10 +45,12 @@ USER_AGENT = (
 )
 TITLE_MIN_LEN = 15  # shorter anchor texts are "all versions" links, not titles
 
-# Scholar records deliberately removed from papers.bib (duplicates of another entry);
+# Scholar records deliberately removed from papers.bib (duplicates, or talks not given by Sarah);
 # without this list the next run would append them again as new papers.
 IGNORED_SCHOLAR_IDS = {
     "e5wmG9Sq2KIC",  # duplicate of fachada2021_polynomial (Polynomial Image-Based Rendering, VCIP 2021)
+    "Wp0gIr-vW9MC",  # 3D Multi-view Displays for Autonomous Vehicles: a talk given by someone else
+    "7PzlFSSx8tAC",  # From Point Cloud to 3D Gaussian Splatting: a talk given by someone else
 }
 
 STOPWORDS = {
