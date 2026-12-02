@@ -152,7 +152,9 @@
       "endDate": "2017-01-01",
       "score": "GPA 3.69",
       "courses": [],
-      "highlights": []
+      "highlights": [
+        "GPA 3.69"
+      ]
     },
     {
       "institution": "Lycée Sainte Geneviève",
