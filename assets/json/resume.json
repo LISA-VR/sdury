@@ -189,6 +189,7 @@
     {
       "title": "Lead developer, RVS (MPEG-I view synthesis reference tool)",
       "date": "2018-01-01",
+      "endDate": "2021-12-31",
       "awarder": "MPEG Immersive Video",
       "summary": "Open-source reference software officially adopted for the MPEG-I standardization of immersive video.",
       "url": "https://gitlab.com/mpeg-i-visual/rvs"
