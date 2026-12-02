@@ -74,10 +74,10 @@
       "endDate": "2023-01-01",
       "summary": "Developed the open-source Reference View Synthesis (RVS) software and its GPU acceleration, adopted as the official MPEG-I view synthesis tool.",
       "highlights": [
-        "Extended RVS to General Linear Camera models using Geometric Algebra",
-        "Created high-quality holographic stereograms from sparse RGBD inputs",
-        "Developed image-based rendering methods for non-Lambertian (refracting, diffracting) objects with open-source datasets",
-        "Designed a pattern-free calibration method for plenoptic 2.0 cameras",
+        "Developed DIBR view synthesis software (RVS)",
+        "Designed DIBR's extension for non-Lambertian objects",
+        "Holographic stereograms",
+        "Calibration and view synthesis for plenoptic cameras",
         "Active contributor to MPEG-I standardization (LVC, MIV, DLF subgroups), 40+ submitted documents"
       ]
     },
@@ -198,11 +198,9 @@
       "keywords": [
         "Plenoptic and light-field camera systems",
         "Depth image-based rendering (DIBR)",
-        "Non-Lambertian object acquisition",
+        "Non-Lambertian object reconstruction and rendering",
         "Holographic stereogram generation",
-        "Geometric algebra for General Linear Camera models",
-        "MPEG Immersive Video standardization",
-        "Neural rendering for plenoptic cameras"
+        "MPEG Immersive Video standardization"
       ]
     }
   ],
