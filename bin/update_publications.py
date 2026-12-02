@@ -60,6 +60,12 @@ IGNORED_SCHOLAR_IDS = {
     "hFOr9nPyWt4C",  # duplicate of fachada2018_free (Free Navigation in Natural Scenery with DIBR)
     "9ZlFYXVOiuMC",  # invited talk (Plenoptic Camera for Virtual Reality); listed under Invited Talks in the CV
     "4DMP91E08xMC",  # duplicate of fachada2023_photorealistic (PhD thesis, title page indexed as the title)
+    # Zenodo datasets: listed on the Links page, not as publications.
+    "_FxGoFyzp5QC",  # Magritte Sphere
+    "ufrVoPGSRksC",  # Magritte Sphere Video
+    "LkGwnXOMwfcC",  # Mirror Magritte Torus Test Sequence
+    "eQOLeE2rZwMC",  # RabbitStamp Test Sequence
+    "WF5omc3nYNoC",  # Transparent Magritte Test Sequence
 }
 
 STOPWORDS = {
