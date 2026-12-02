@@ -66,6 +66,10 @@ IGNORED_SCHOLAR_IDS = {
     "LkGwnXOMwfcC",  # Mirror Magritte Torus Test Sequence
     "eQOLeE2rZwMC",  # RabbitStamp Test Sequence
     "WF5omc3nYNoC",  # Transparent Magritte Test Sequence
+    # Not publications.
+    "2osOgNQ5qMEC",  # D-Houdini: rejected paper
+    "9yKSN-GCB0IC",  # RaViS (2019): code record
+    "u5HHmVD_uO8C",  # RVS kickstart: example test sequences and config files
 }
 
 STOPWORDS = {
