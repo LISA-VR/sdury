@@ -51,6 +51,7 @@ IGNORED_SCHOLAR_IDS = {
     "e5wmG9Sq2KIC",  # duplicate of fachada2021_polynomial (Polynomial Image-Based Rendering, VCIP 2021)
     "Wp0gIr-vW9MC",  # 3D Multi-view Displays for Autonomous Vehicles: a talk given by someone else
     "7PzlFSSx8tAC",  # From Point Cloud to 3D Gaussian Splatting: a talk given by someone else
+    "hC7cP41nSMkC",  # duplicate of fachada2024_pattern (Pattern and Subaperture-free Calibration, EUVIP 2024)
 }
 
 STOPWORDS = {
