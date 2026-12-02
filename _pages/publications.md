@@ -22,4 +22,5 @@ nav_order: 2
 <!-- Keep paper thumbnails no taller than the entry text next to them. -->
 <style>
   ol.bibliography .preview { max-height: 120px; width: auto; max-width: 100%; object-fit: contain; }
+  ol.bibliography .abbr { text-align: right; }
 </style>

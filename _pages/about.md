@@ -31,4 +31,5 @@ Two extensions matter most to me. The first is **non-Lambertian content**: gloss
   }
   /* Keep paper thumbnails no taller than the entry text next to them. */
   ol.bibliography .preview { max-height: 120px; width: auto; max-width: 100%; object-fit: contain; }
+  ol.bibliography .abbr { text-align: right; }
 </style>
