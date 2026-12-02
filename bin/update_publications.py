@@ -45,6 +45,12 @@ USER_AGENT = (
 )
 TITLE_MIN_LEN = 15  # shorter anchor texts are "all versions" links, not titles
 
+# Scholar records deliberately removed from papers.bib (duplicates of another entry);
+# without this list the next run would append them again as new papers.
+IGNORED_SCHOLAR_IDS = {
+    "e5wmG9Sq2KIC",  # duplicate of fachada2021_polynomial (Polynomial Image-Based Rendering, VCIP 2021)
+}
+
 STOPWORDS = {
     "a", "an", "the", "and", "or", "of", "on", "in", "for", "to", "from",
     "with", "via", "towards", "using", "based", "toward", "study", "part",
@@ -440,7 +446,7 @@ def write_if_changed(path: Path, text: str, dry: bool) -> bool:
 def main():
     dry = "--dry-run" in sys.argv
     uid = load_scholar_userid()
-    papers = fetch_all(uid)
+    papers = [p for p in fetch_all(uid) if p["scholar_id"] not in IGNORED_SCHOLAR_IDS]
 
     bib_text = BIB_PATH.read_text() if BIB_PATH.exists() else ""
     new_bib, added, updated = merge_bib(bib_text, papers)
