@@ -18,10 +18,6 @@ profile:
 
 I am a researcher at LISA-VR, Université libre de Bruxelles. My work sits at the intersection of view synthesis, plenoptic imaging, and virtual reality: I build methods that recover and render real-world scenes directly from images, and I care about making those methods fast, robust, and useful outside the lab.
 
-## Background
-
-I did preparatory classes in mathematics, physics, and computer science in Versailles, an engineering degree (GPA 3.69) in mathematics and computer science at École Polytechnique, and a master's in Interactive Entertainment Technologies at Trinity College Dublin, completed with distinction. I joined LISA in 2017 as an FNRS doctoral researcher and defended my Ph.D. in 2023, supervised by Gauthier Lafruit and Mehrdad Teratani; my thesis was on photo-realistic depth image-based view synthesis with multi-input modality. I have continued the work at LISA as a postdoctoral researcher, where it spans plenoptic imaging and differentiable rendering.
-
 ## Research
 
 My research is organized around a few connected questions.
@@ -37,3 +33,7 @@ My research is organized around a few connected questions.
 ## Software and service
 
 Beyond publications, I lead the development of the open-source **RVS** tool and the **RLC** and **RPVC** reference tools for plenoptic 2.0 cameras (subaperture extraction and pattern-free calibration), all released for the community and used in MPEG work. I have been an active contributor to the MPEG Immersive Video working group (MPEG-I) since 2017, in its LVC, MIV, and DLF subgroups, with more than forty submitted documents. I curate a growing set of public multi-view, plenoptic, and non-Lambertian scene datasets, and I supervise doctoral and master's students on plenoptic camera systems and free-navigation rendering.
+
+## Background
+
+I did preparatory classes in mathematics, physics, and computer science in Versailles, an engineering degree (GPA 3.69) in mathematics and computer science at École Polytechnique, and a master's in Interactive Entertainment Technologies at Trinity College Dublin, completed with distinction. I joined LISA in 2017 as an FNRS doctoral researcher and defended my Ph.D. in 2023, supervised by Gauthier Lafruit and Mehrdad Teratani; my thesis was on photo-realistic depth image-based view synthesis with multi-input modality. I have continued the work at LISA as a postdoctoral researcher, where it spans plenoptic imaging and differentiable rendering.
