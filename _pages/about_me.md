@@ -20,7 +20,7 @@ I am a researcher at LISA-VR, Université libre de Bruxelles. My work sits at th
 
 ## Background
 
-I did preparatory classes in mathematics, physics, and computer science in Paris, an engineering degree (GPA 3.69) in mathematics and computer science at École Polytechnique, and a master's in Interactive Entertainment Technologies at Trinity College Dublin, completed with distinction. I joined LISA in 2017 as an FNRS doctoral researcher and defended my Ph.D. in 2023, supervised by Gauthier Lafruit and Mehrdad Teratani; my thesis was on photo-realistic depth image-based view synthesis with multi-input modality. I have continued the work at LISA as a postdoctoral researcher, where it spans plenoptic imaging and differentiable rendering.
+I did preparatory classes in mathematics, physics, and computer science in Versailles, an engineering degree (GPA 3.69) in mathematics and computer science at École Polytechnique, and a master's in Interactive Entertainment Technologies at Trinity College Dublin, completed with distinction. I joined LISA in 2017 as an FNRS doctoral researcher and defended my Ph.D. in 2023, supervised by Gauthier Lafruit and Mehrdad Teratani; my thesis was on photo-realistic depth image-based view synthesis with multi-input modality. I have continued the work at LISA as a postdoctoral researcher, where it spans plenoptic imaging and differentiable rendering.
 
 ## Research
 
