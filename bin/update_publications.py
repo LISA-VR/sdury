@@ -52,6 +52,14 @@ IGNORED_SCHOLAR_IDS = {
     "Wp0gIr-vW9MC",  # 3D Multi-view Displays for Autonomous Vehicles: a talk given by someone else
     "7PzlFSSx8tAC",  # From Point Cloud to 3D Gaussian Splatting: a talk given by someone else
     "hC7cP41nSMkC",  # duplicate of fachada2024_pattern (Pattern and Subaperture-free Calibration, EUVIP 2024)
+    "j3f4tGmQtD8C",  # duplicate of fachada2025_microimage (Micro-Image Domain View Synthesizer, journal presentation)
+    "mB3voiENLucC",  # duplicate of fachada2022_patternfree (Pattern-free Plenoptic 2.0 Camera Calibration)
+    "iH-uZ7U-co4C",  # duplicate of fachada2021_depth (DIBR of non-Lambertian Content in MPEG Immersive Video)
+    "HDshCWvjkbEC",  # duplicate of fachada2020_xslit (Xslit cameras for free navigation with DIBR)
+    "TQgYirikUcIC",  # duplicate of fachada2018_depth (DIBR with multiple reference views for VR)
+    "hFOr9nPyWt4C",  # duplicate of fachada2018_free (Free Navigation in Natural Scenery with DIBR)
+    "9ZlFYXVOiuMC",  # invited talk (Plenoptic Camera for Virtual Reality); listed under Invited Talks in the CV
+    "4DMP91E08xMC",  # duplicate of fachada2023_photorealistic (PhD thesis, title page indexed as the title)
 }
 
 STOPWORDS = {
