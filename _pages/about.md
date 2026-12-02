@@ -29,4 +29,6 @@ Two extensions matter most to me. The first is **non-Lambertian content**: gloss
   h2:has(> a[href$="/publications/"])::first-letter {
     text-transform: uppercase;
   }
+  /* Keep paper thumbnails no taller than the entry text next to them. */
+  ol.bibliography .preview { max-height: 120px; width: auto; max-width: 100%; object-fit: contain; }
 </style>

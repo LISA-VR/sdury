@@ -54,7 +54,7 @@ nav_order: 6
 {% endfor %}
 
 <style>
-  .datasets { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1.5rem; }
-  .dataset { display: flex; gap: 1rem; align-items: center; }
-  .dataset img { width: 80px; height: 50px; object-fit: cover; border-radius: 4px; flex-shrink: 0; }
+  .datasets { display: flex; flex-direction: column; gap: 0.375rem; margin-bottom: 1.5rem; }
+  .dataset { display: flex; gap: 0.75rem; align-items: center; }
+  .dataset img { width: 96px; height: 60px; object-fit: cover; border-radius: 4px; flex-shrink: 0; }
   .dataset-meta { font-size: 0.875rem; opacity: 0.8; margin-top: 0.25rem; }</style>
