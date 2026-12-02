@@ -1,6 +1,13 @@
 ---
 version: 1
 overrides:
+  _includes/cv/awards.liquid:
+    owner: al_folio_cv
+    gem_version: 1.0.2
+    upstream_path: templates/cv/awards.liquid
+    upstream_sha256: 91482f4a80093cdcf967e6e50aa57ea5d0f8f8603148165e6ff7229061b5f78b
+    local_sha256: ba0009e6b4772b49e11e412277b470f6aed411b16d0d9bff5e295d8faad8d7cc
+    acknowledged_at: '2026-12-02'
   _includes/cv/render.liquid:
     owner: al_folio_cv
     gem_version: 1.0.2

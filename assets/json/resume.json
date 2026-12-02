@@ -169,25 +169,27 @@
   ],
   "awards": [
     {
-      "title": "Lead developer, RVS (MPEG-I view synthesis reference tool)",
-      "date": "2018-01-01",
-      "awarder": "MPEG Immersive Video",
-      "summary": "Open-source reference software officially adopted for the MPEG-I standardization of immersive video.",
-      "url": "https://gitlab.com/mpeg-i-visual/rvs"
-    },
-    {
-      "title": "Contributor, MPEG-I Immersive Video Standardization",
-      "date": "2017-01-01",
-      "awarder": "ISO/IEC JTC1/SC29/WG11",
-      "summary": "Active in the LVC, MIV, and DLF subgroups with more than 40 submitted MPEG documents. Maintainer of the public [MPEG lenslet video coding](https://gitlab.com/mpeg-lenslet-video-coding) repositories.",
+      "title": "Contributor, LVC (MPEG Lenslet Video Coding)",
+      "date": "2025-01-01",
+      "endDate": "2026-12-31",
+      "awarder": "MPEG Lenslet Video Coding",
+      "summary": "Plenoptic video compression.",
       "url": "https://gitlab.com/mpeg-lenslet-video-coding"
     },
     {
       "title": "Curator, 10+ public multi-view and plenoptic datasets",
       "date": "2021-01-01",
+      "endDate": "present",
       "awarder": "Zenodo",
       "summary": "Publicly available datasets for multiview, plenoptic, and non-Lambertian scene acquisition.",
       "url": "https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Fachada%2C%20Sarah%22&l=list&p=1&s=10&sort=bestmatch"
+    },
+    {
+      "title": "Lead developer, RVS (MPEG-I view synthesis reference tool)",
+      "date": "2018-01-01",
+      "awarder": "MPEG Immersive Video",
+      "summary": "Open-source reference software officially adopted for the MPEG-I standardization of immersive video.",
+      "url": "https://gitlab.com/mpeg-i-visual/rvs"
     }
   ],
   "talks": [
@@ -195,7 +197,8 @@
       "title": "Plenoptic Camera for Virtual Reality - Insight to its Applications",
       "date": "2024-08-22",
       "awarder": "Intelligent Vehicles and Transportation Workshop 2024",
-      "summary": "Université libre de Bruxelles, Belgium"
+      "summary": "Université libre de Bruxelles, Belgium",
+      "url": "https://dipot.ulb.ac.be/dspace/bitstream/2013/384505/3/workshop.pptx"
     }
   ],
   "certificates": [],
