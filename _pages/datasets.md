@@ -2,9 +2,8 @@
 layout: page
 permalink: /datasets/
 title: Datasets
-description: Public multiview, plenoptic and non-Lambertian datasets.
 nav: true
-nav_order: 6
+nav_order: 3
 ---
 
 All my datasets are on [my Zenodo page](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Fachada%2C%20Sarah%22&l=list&p=1&s=10&sort=bestmatch), and the lab's are gathered in the [LISA-VR Zenodo community](https://zenodo.org/communities/lisavr).
